@@ -1,0 +1,15 @@
+[package]
+name = "indirection_bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Sebastian Sastre"]
+
+[dependencies]
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "indirection_bench"
+harness = false
